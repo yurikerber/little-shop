@@ -1,0 +1,65 @@
+{
+  "whatsappNumber": "5511999999999",
+  "items": [
+    {
+      "id": "xbox-series-x",
+      "title": "Xbox Series X 1TB e 1 Controle",
+      "description": "Xbox Series X em ótimo estado, com 1 controle.",
+      "price": "R$ 4.000 (negociável)",
+      "category": "Eletrônicos",
+      "condition": "Ótimo estado",
+      "images": [
+        "https://m.media-amazon.com/images/I/516pVDAQMnL._AC_SX679_.jpg",
+        "https://m.media-amazon.com/images/I/41wbBaMnh2L._AC_SX679_.jpg",
+        "https://m.media-amazon.com/images/I/41EERjaB89L._AC_SX679_.jpg",
+        "https://m.media-amazon.com/images/I/41bOiGBfDGL._AC_SX679_.jpg"
+      ]
+    },
+    {
+      "id": "lightbar-superframe",
+      "title": "Lightbar SuperFrame Lumen LED para Monitor",
+      "description": "Lightbar SuperFrame Lumen, LED para Monitor, Painel Smart, Ajustável, Cinza Aço, modelo SF-ML-LN450B. Em ótimo estado, acompanha 1 controle.",
+      "price": "R$ 150",
+      "category": "Eletrônicos",
+      "condition": "Ótimo estado",
+      "images": [
+        "https://img.terabyteshop.com.br/produto/g/lightbar-superframe-lumen-led-para-monitor-painel-smart-ajustavel-cinza-aco-sf-ml-ln450b_231589.jpg",
+        "https://img.terabyteshop.com.br/produto/g/lightbar-superframe-lumen-led-para-monitor-painel-smart-ajustavel-cinza-aco-sf-ml-ln450b_231590.jpg",
+        "https://img.terabyteshop.com.br/produto/g/lightbar-superframe-lumen-led-para-monitor-painel-smart-ajustavel-cinza-aco-sf-ml-ln450b_231587.jpg",
+        "https://img.terabyteshop.com.br/produto/g/lightbar-superframe-lumen-led-para-monitor-painel-smart-ajustavel-cinza-aco-sf-ml-ln450b_231588.jpg",
+        "https://img.terabyteshop.com.br/produto/g/lightbar-superframe-lumen-led-para-monitor-painel-smart-ajustavel-cinza-aco-sf-ml-ln450b_231591.jpg"
+      ]
+    },
+    {
+      "id": "monitor-samsung-curvo",
+      "title": "Monitor Gamer Samsung Curvo 24\" LED",
+      "description": "Monitor Gamer Samsung LED 24'', Widescreen Curvo, Full HD (1920x1080), 144Hz, 1ms, FreeSync, HDMI/DisplayPort. Modelo LC24FG70FQLXZD. Em ótimo estado, imagem perfeita, sem marcas ou riscos. Excelente para jogos e uso geral.",
+      "price": "R$ 680 (negociável)",
+      "category": "Eletrônicos",
+      "condition": "Ótimo estado",
+      "images": [
+        "https://images1.kabum.com.br/produtos/fotos/89121/89121_1494612558_gg.jpg",
+        "https://images1.kabum.com.br/produtos/fotos/89121/89121_index_gg.jpg",
+        "https://images1.kabum.com.br/produtos/fotos/89121/89121_1494612570_gg.jpg",
+        "https://images1.kabum.com.br/produtos/fotos/89121/89121_1494612575_gg.jpg",
+        "https://images1.kabum.com.br/produtos/fotos/89121/89121_1494612563_gg.jpg",
+        "https://images1.kabum.com.br/produtos/fotos/89121/89121_1494612584_gg.jpg",
+        "https://images1.kabum.com.br/produtos/fotos/89121/89121_1494612593_gg.jpg"
+      ]
+    },
+    {
+      "id": "PHI-PTV55G20AGS-P",
+      "title": "Smart TV 55” Philco 4K PTV55G20AGS Android TV Led - Bivolt",
+      "description": "• Resolução 4K: Imagens em altíssima definição\n\n• Dolby Atmos: Som muito mais rico, limpo e poderoso\n\n• Google Assistente: Interaja com a TV através de comandos de voz",
+      "price": "R$ 1.800",
+      "category": "Eletrônicos",
+      "condition": "Ótimo estado",
+      "images": [
+        "https://philco.vtexassets.com/arquivos/ids/250369-1200-1200?v=638549158151200000&width=1200&height=1200&aspect=true",
+        "https://philco.vtexassets.com/arquivos/ids/250370-1200-1200?v=638754145216370000&width=1200&height=1200&aspect=true",
+        "https://philco.vtexassets.com/arquivos/ids/250371-1200-1200?v=638754145216530000&width=1200&height=1200&aspect=true",
+        "https://philco.vtexassets.com/arquivos/ids/250372-1200-1200?v=638754145216530000&width=1200&height=1200&aspect=true"
+      ]
+    }
+  ]
+}
