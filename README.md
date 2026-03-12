@@ -1,4 +1,4 @@
-# Lil Shop – Itens da mudança
+# Itens da mudança
 
 Site estático para anunciar itens à venda na mudança. Sem backend: os visitantes entram em contato pelo WhatsApp.
 
