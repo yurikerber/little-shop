@@ -5,7 +5,7 @@ import Footer from "./components/Footer";
 import ProductCard from "./components/ProductCard";
 import ProductModal from "./components/ProductModal";
 
-const whatsappNumber = data.whatsappNumber ?? "5511999999999";
+const whatsappNumber = data.whatsappNumber ?? "5551995285287";
 const items = data.items ?? [];
 
 const ALL_CATEGORIES = "Todos";

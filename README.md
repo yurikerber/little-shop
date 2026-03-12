@@ -15,7 +15,7 @@ Abre em [http://localhost:5173](http://localhost:5173).
 
 Edite o arquivo **`src/data/items.json`**:
 
-- **whatsappNumber**: número com DDI, sem `+` (ex.: `5511999999999`).
+- **whatsappNumber**: número com DDI, sem `+` (ex.: `5551995285287`).
 - **items**: lista de produtos. Cada item pode ter:
   - `id`: único (ex.: `"sofa-cinza"`).
   - `title`: nome do produto.
